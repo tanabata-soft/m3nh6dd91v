@@ -42,6 +42,10 @@
         case 'over': this.tone(392, 0.22, 'triangle', 0.16); this.tone(330, 0.22, 'triangle', 0.16, null, 0.18); this.tone(262, 0.4, 'triangle', 0.16, null, 0.36); break;
         case 'clear': this.tone(523, 0.14, 'sine', 0.15); this.tone(659, 0.14, 'sine', 0.15, null, 0.1); this.tone(784, 0.14, 'sine', 0.15, null, 0.2); this.tone(1047, 0.34, 'sine', 0.16, null, 0.3); break;
         case 'start': this.tone(523, 0.1, 'sine', 0.12); this.tone(784, 0.16, 'sine', 0.12, null, 0.08); break;
+        case 'cut': this.tone(240, 0.09, 'square', 0.18, 65); this.tone(1500, 0.05, 'sine', 0.09, 700, 0.01); this.tone(90, 0.12, 'sine', 0.16, 55, 0.02); break;
+        case 'laser': this.tone(1500, 0.1, 'sawtooth', 0.06, 620); break;
+        case 'power': this.tone(587, 0.09, 'sine', 0.14); this.tone(880, 0.09, 'sine', 0.14, null, 0.07); this.tone(1175, 0.16, 'sine', 0.14, null, 0.14); break;
+        case 'flip': this.tone(520, 0.09, 'triangle', 0.13, 880); break;
       }
     },
     toggleMute: function () {

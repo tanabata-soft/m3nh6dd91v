@@ -1,7 +1,7 @@
 /* アプリ本体: ホーム画面 / ゲーム起動・終了 / HUD / 一時停止 / ベストスコア */
 (function () {
   'use strict';
-  var ORDER = ['stack', 'skyhop', 'tunnel', 'orbit', 'break'];
+  var ORDER = ['stack', 'skyhop', 'cucumber', 'puzzle', 'break'];
   var $ = function (id) { return document.getElementById(id); };
 
   var homeScreen = $('home-screen'), gameScreen = $('game-screen');

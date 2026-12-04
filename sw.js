@@ -1,5 +1,5 @@
 /* ゆめいろ3Dゲーム集 Service Worker — 初回アクセスで全ファイルをキャッシュし、オフラインでも遊べるようにする */
-var CACHE_NAME = 'yumeiro-3d-v1';
+var CACHE_NAME = 'yumeiro-3d-v2';
 var ASSETS = [
   './',
   './index.html',
@@ -11,8 +11,8 @@ var ASSETS = [
   './js/util.js',
   './js/game-stack.js',
   './js/game-skyhop.js',
-  './js/game-tunnel.js',
-  './js/game-orbit.js',
+  './js/game-cucumber.js',
+  './js/game-puzzle.js',
   './js/game-break.js',
   './js/app.js'
 ];
