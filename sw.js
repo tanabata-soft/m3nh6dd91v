@@ -1,5 +1,5 @@
 /* ゆめいろ3Dゲーム集 Service Worker — 初回アクセスで全ファイルをキャッシュし、オフラインでも遊べるようにする */
-var CACHE_NAME = 'yumeiro-3d-v2';
+var CACHE_NAME = 'yumeiro-3d-v3';
 var ASSETS = [
   './',
   './index.html',
