@@ -121,6 +121,41 @@ body {
   font-size: 10px; font-weight: 900; letter-spacing: .22em; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.7);
 }
 
+/* ---------- クリスタルブレイク: ダメージ表示 ---------- */
+.popup-layer { position: absolute; inset: 0; z-index: 7; pointer-events: none; overflow: hidden; }
+.dmg-pop {
+  position: absolute; transform: translate(-50%, -50%); pointer-events: none;
+  font-size: 17px; font-weight: 900; color: #fff; white-space: nowrap;
+  text-shadow: 0 1px 6px rgba(0,0,0,.75), 0 0 12px rgba(255,80,80,.55);
+}
+.dmg-pop.grey { font-size: 13px; color: #c9d2e0; text-shadow: 0 1px 5px rgba(0,0,0,.7); }
+.dmg-pop.hurt { font-size: 15px; color: #ff9d9d; }
+.dmg-vignette {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse at center, transparent 52%, rgba(255,26,40,.6) 100%);
+}
+
+/* ---------- シルエットあわせ: 制限カウンタ ---------- */
+.sil-hud {
+  position: absolute; top: calc(max(10px, env(safe-area-inset-top)) + 234px); left: 50%; transform: translateX(-50%);
+  display: flex; gap: 10px; z-index: 4; pointer-events: none;
+}
+.sil-count {
+  background: rgba(16,20,46,.62); border: 1px solid rgba(255,255,255,.3); border-radius: 999px;
+  padding: 7px 14px; font-size: 15px; font-weight: 900; color: #fff; backdrop-filter: blur(6px);
+  box-shadow: 0 6px 16px rgba(0,0,0,.3); white-space: nowrap;
+}
+.sil-count.warn { color: #ff8080; border-color: #ff5d5d; animation: silpulse .45s ease-in-out infinite alternate; }
+@keyframes silpulse { from { transform: scale(1); } to { transform: scale(1.13); } }
+
+/* ---------- きゅうり切り: ラウンド評価パネル ---------- */
+.cuke-eval-card { max-height: 84dvh; overflow-y: auto; }
+.cuke-stamp { font-size: 31px; font-weight: 900; margin-bottom: 4px; }
+.cuke-stamp.pass { color: #8dffb0; }
+.cuke-stamp.fail { color: #ff8080; }
+.cuke-note { font-size: 12px !important; color: #9aa0d8 !important; }
+.cuke-fail-reason { color: #ffb3b3 !important; font-weight: 700; }
+
 /* ---------- きゅうり切り: 最終結果 ---------- */
 .cuke-results { font-size: 12.5px !important; line-height: 1.65 !important; text-align: left; max-height: 44vh; overflow-y: auto; }
 .cuke-round { margin-bottom: 8px; background: rgba(255,255,255,.07); border-radius: 10px; padding: 7px 9px; }
