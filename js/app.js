@@ -1,7 +1,8 @@
 /* アプリ本体: ホーム画面 / ゲーム起動・終了 / HUD / 一時停止 / ベストスコア */
 (function () {
   'use strict';
-  var ORDER = ['stack', 'skyhop', 'cucumber', 'puzzle', 'break'];
+  var ORDER = ['stack', 'skyhop', 'cucumber', 'silhouette', 'break'];
+  try { localStorage.removeItem('yumeiro_best_puzzle'); } catch (e) {} // 廃止した ぴかぴかキューブ のベストを掃除
   var $ = function (id) { return document.getElementById(id); };
 
   var homeScreen = $('home-screen'), gameScreen = $('game-screen');
